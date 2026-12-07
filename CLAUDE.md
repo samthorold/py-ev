@@ -2,6 +2,8 @@
 
 Python discrete event loop. src layout: the package is `src/pyev/`, tests are in `tests/`.
 
+@~/.claude/commons/guides/python.md
+
 ## Tooling
 
 Managed with uv. See the README's Development section for commands.
